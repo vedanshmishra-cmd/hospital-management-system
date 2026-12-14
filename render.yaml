@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: carebridge-hospital-management
+    runtime: python
+    buildCommand: echo "No external dependencies to install"
+    startCommand: python3 app.py
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      # Uncomment below if you attach a Render Persistent Disk mounted at /var/data
+      # - key: DB_PATH
+      #   value: /var/data/hospital.db

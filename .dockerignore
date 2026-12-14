@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+hospital.db
+hospital.db-journal
+.env
+.git/

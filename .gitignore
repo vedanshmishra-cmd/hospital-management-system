@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+hospital.db
+hospital.db-journal
+hospital.db-wal
+.env
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
